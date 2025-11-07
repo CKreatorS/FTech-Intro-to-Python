@@ -252,10 +252,17 @@ Functions
     
 # print(generateEvens(12))
 
-def average(*values):
-    sum = 0
-    for v in values:
-        sum += v
-    return float(sum/len(values))
+# def average(*values):
+#     sum = 0
+#     for v in values:
+#         sum += v
+#     return float(sum/len(values))
 
-print(average(27,9))
+# print(average(27,9))
+
+"""
+File Operations and Mode Flags 
+"""
+
+myFile = open("filename", "mode")
+myFile = open('filename')
